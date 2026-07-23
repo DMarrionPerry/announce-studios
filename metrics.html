@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metrics Dashboard — Announce Studios</title>
+<meta name="description" content="Results across every workflow. See the numbers behind every AI system we build for home service businesses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Announce <span>Studios</span></a>
+    <div class="nav-links">
+      <a href="work.html" class="nav-link" data-page="work.html">Work</a>
+      <a href="ai-era.html" class="nav-link" data-page="ai-era.html">AI Era</a>
+      <a href="clientele.html" class="nav-link" data-page="clientele.html">Clientele</a>
+      <a href="metrics.html" class="nav-link" data-page="metrics.html">Metrics</a>
+      <a href="studies.html" class="nav-link" data-page="studies.html">Studies</a>
+      <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
+    </div>
+    <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Book a Consultation</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="work.html" class="nav-link">Work</a>
+  <a href="ai-era.html" class="nav-link">AI Era</a>
+  <a href="clientele.html" class="nav-link">Clientele</a>
+  <a href="metrics.html" class="nav-link">Metrics</a>
+  <a href="studies.html" class="nav-link">Studies</a>
+  <a href="contact.html" class="nav-link">Contact</a>
+  <a href="contact.html" class="btn btn-primary">Book a Consultation</a>
+</div>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb-bar">
+  <div class="breadcrumb-inner">
+    <a href="index.html" class="breadcrumb-link">Home</a>
+    <span class="breadcrumb-sep">›</span>
+    <span class="breadcrumb-current">Metrics</span>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow fade-in">BY THE NUMBERS</span>
+    <h1 class="section-title fade-in delay-1">Results across every workflow.</h1>
+    <p class="section-sub fade-in delay-2">Pick a workflow to see what it moves. Every metric below comes from real client deployments — not projections.</p>
+  </div>
+</section>
+
+<!-- TABS DASHBOARD -->
+<section class="section" style="background:#fff;">
+  <div class="container">
+    <div class="tabs-wrapper">
+      <div class="tabs-nav fade-in">
+        <button class="tab-btn" data-tab="all">All</button>
+        <button class="tab-btn" data-tab="receptionist">Receptionist</button>
+        <button class="tab-btn" data-tab="missed">Missed Call</button>
+        <button class="tab-btn" data-tab="speed">Speed-to-Lead</button>
+        <button class="tab-btn" data-tab="reviews">Reviews</button>
+        <button class="tab-btn" data-tab="followup">Follow-Up</button>
+        <button class="tab-btn" data-tab="invoices">Invoices</button>
+        <button class="tab-btn" data-tab="crm">CRM</button>
+        <button class="tab-btn" data-tab="outreach">Outreach</button>
+      </div>
+
+      <!-- ALL -->
+      <div class="tab-panel" id="tab-all">
+        <div class="metrics-grid">
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="94%">0%</div>
+            <div class="metric-label">Missed calls captured with AI Receptionist</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="71%">0%</div>
+            <div class="metric-label">Peak call-to-booking conversion rate</div>
+          </div>
+          <div class="metric-card fade-in delay-2">
+            <div class="metric-number" data-val="28">0</div>
+            <div class="metric-label">Seconds average missed call response time</div>
+          </div>
+          <div class="metric-card fade-in delay-3">
+            <div class="metric-number" data-val="5x">0x</div>
+            <div class="metric-label">Higher close rate with sub-60-second response</div>
+          </div>
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="3.2x">0x</div>
+            <div class="metric-label">More 5-star reviews within 60 days</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="340%">0%</div>
+            <div class="metric-label">More bookings from automated follow-up</div>
+          </div>
+          <div class="metric-card fade-in delay-2">
+            <div class="metric-number" data-val="41%">0%</div>
+            <div class="metric-label">Faster invoice collection</div>
+          </div>
+          <div class="metric-card fade-in delay-3">
+            <div class="metric-number" data-val="$300K">$0</div>
+            <div class="metric-label">Booked from reactivated leads in 90 days</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RECEPTIONIST -->
+      <div class="tab-panel" id="tab-receptionist">
+        <div class="metrics-grid">
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="94%">0%</div>
+            <div class="metric-label">Call capture rate (up from industry avg. of 33%)</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="71%">0%</div>
+            <div class="metric-label">Call-to-booking conversion at peak performance</div>
+          </div>
+          <div class="metric-card fade-in delay-2">
+            <div class="metric-number" data-val="24">0</div>
+            <div class="metric-label">Hours per day of active call coverage</div>
+          </div>
+          <div class="metric-card fade-in delay-3">
+            <div class="metric-number" data-val="$0">$-</div>
+            <div class="metric-label">Receptionist staffing cost after automation</div>
+          </div>
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="38%">0%</div>
+            <div class="metric-label">Average lift in call-to-book rate at 90 days</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="2.4x">0x</div>
+            <div class="metric-label">More appointments booked per week</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MISSED CALL -->
+      <div class="tab-panel" id="tab-missed">
+        <div class="metrics-grid">
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="28">0</div>
+            <div class="metric-label">Seconds to first SMS after a missed call</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="82%">0%</div>
+            <div class="metric-label">Of missed callers respond to AI text follow-up</div>
+          </div>
+          <div class="metric-card fade-in delay-2">
+            <div class="metric-number" data-val="18">0</div>
+            <div class="metric-label">Of 22 missed calls recovered and booked (CoolBreeze)</div>
+          </div>
+          <div class="metric-card fade-in delay-3">
+            <div class="metric-number" data-val="67%">0%</div>
+            <div class="metric-label">Of home service calls currently go to voicemail</div>
+          </div>
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="85%">0%</div>
+            <div class="metric-label">Of voicemail callers leave no message and move on</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="$2,847">$0</div>
+            <div class="metric-label">Average monthly revenue lost before automation</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPEED TO LEAD -->
+      <div class="tab-panel" id="tab-speed">
+        <div class="metrics-grid">
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="60">0</div>
+            <div class="metric-label">Seconds max response time to new web leads</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="5x">0x</div>
+            <div class="metric-label">Higher likelihood of qualifying a lead at &lt;1 min</div>
+          </div>
+          <div class="metric-card fade-in delay-2">
+            <div class="metric-number" data-val="21x">0x</div>
+            <div class="metric-label">More likely to connect if you respond in 5 minutes vs. 30</div>
+          </div>
+          <div class="metric-card fade-in delay-3">
+            <div class="metric-number" data-val="62%">0%</div>
+            <div class="metric-label">Close rate lift at Portfolio Restoration after deployment</div>
+          </div>
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="6">0</div>
+            <div class="metric-label">Hour average industry response time (before AI)</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="28">0</div>
+            <div class="metric-label">Seconds — what we bring it down to</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- REVIEWS -->
+      <div class="tab-panel" id="tab-reviews">
+        <div class="metrics-grid">
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="3.2x">0x</div>
+            <div class="metric-label">More Google reviews generated per month</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="4.9">0</div>
+            <div class="metric-label">Star rating reached by Tampa Bay Plumbing (from 3.8)</div>
+          </div>
+          <div class="metric-card fade-in delay-2">
+            <div class="metric-number" data-val="94">0</div>
+            <div class="metric-label">New reviews earned in first 60 days (Tampa Bay)</div>
+          </div>
+          <div class="metric-card fade-in delay-3">
+            <div class="metric-number" data-val="87%">0%</div>
+            <div class="metric-label">Of consumers read reviews before choosing a local service biz</div>
+          </div>
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="2x">0x</div>
+            <div class="metric-label">Inbound call volume increase from Google ranking lift</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="4">0</div>
+            <div class="metric-label">Hours after job completion — optimal review request timing</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOLLOW-UP -->
+      <div class="tab-panel" id="tab-followup">
+        <div class="metrics-grid">
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="340%">0%</div>
+            <div class="metric-label">More bookings from automated multi-touch follow-up</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="1.3">0</div>
+            <div class="metric-label">Average times reps follow up before giving up (industry)</div>
+          </div>
+          <div class="metric-card fade-in delay-2">
+            <div class="metric-number" data-val="12">0</div>
+            <div class="metric-label">Touchpoints our system executes before archiving a lead</div>
+          </div>
+          <div class="metric-card fade-in delay-3">
+            <div class="metric-number" data-val="74%">0%</div>
+            <div class="metric-label">Of consumers switch providers for better communication</div>
+          </div>
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="21">0</div>
+            <div class="metric-label">Days of automated follow-up per unsold estimate</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="0">0</div>
+            <div class="metric-label">Hours of admin time spent on manual follow-up</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INVOICES -->
+      <div class="tab-panel" id="tab-invoices">
+        <div class="metrics-grid">
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="41%">0%</div>
+            <div class="metric-label">Faster average invoice collection vs. manual process</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="3">0</div>
+            <div class="metric-label">Automated payment reminders per outstanding invoice</div>
+          </div>
+          <div class="metric-card fade-in delay-2">
+            <div class="metric-number" data-val="0">0</div>
+            <div class="metric-label">Awkward follow-up calls required from your team</div>
+          </div>
+          <div class="metric-card fade-in delay-3">
+            <div class="metric-number" data-val="82%">0%</div>
+            <div class="metric-label">Of invoices paid within 7 days under automation</div>
+          </div>
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="$18K+">$0</div>
+            <div class="metric-label">Average reduction in outstanding A/R per client</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="5">0</div>
+            <div class="metric-label">Hours per week saved on invoicing admin</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CRM -->
+      <div class="tab-panel" id="tab-crm">
+        <div class="metrics-grid">
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="100%">0%</div>
+            <div class="metric-label">Of leads automatically logged with full context</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="0">0</div>
+            <div class="metric-label">Leads lost in handoff between call and calendar</div>
+          </div>
+          <div class="metric-card fade-in delay-2">
+            <div class="metric-number" data-val="1">0</div>
+            <div class="metric-label">Centralized system for every call, lead, and job</div>
+          </div>
+          <div class="metric-card fade-in delay-3">
+            <div class="metric-number" data-val="67%">0%</div>
+            <div class="metric-label">Reduction in unqualified calls reaching sales team</div>
+          </div>
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="8">0</div>
+            <div class="metric-label">Hours per week saved on manual data entry</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="100%">0%</div>
+            <div class="metric-label">Pipeline visibility across every lead stage</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- OUTREACH -->
+      <div class="tab-panel" id="tab-outreach">
+        <div class="metrics-grid">
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="$300K">$0</div>
+            <div class="metric-label">Booked from reactivated leads in 90 days (Jacksonville)</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="4">0</div>
+            <div class="metric-label">Years of dormant customer data put to work</div>
+          </div>
+          <div class="metric-card fade-in delay-2">
+            <div class="metric-number" data-val="0">0</div>
+            <div class="metric-label">Manual hours required to run reactivation campaigns</div>
+          </div>
+          <div class="metric-card fade-in delay-3">
+            <div class="metric-number" data-val="28%">0%</div>
+            <div class="metric-label">Average reactivation rate from dormant customer lists</div>
+          </div>
+          <div class="metric-card fade-in">
+            <div class="metric-number" data-val="7x">0x</div>
+            <div class="metric-label">Lower cost to retain a customer vs. acquire a new one</div>
+          </div>
+          <div class="metric-card fade-in delay-1">
+            <div class="metric-number" data-val="90">0</div>
+            <div class="metric-label">Day window to achieve full reactivation results</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SMS SECTION -->
+<section class="sms-section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:40px;">
+      <span class="eyebrow" style="color:rgba(255,255,255,0.5);">HOW IT LOOKS IN THE FIELD</span>
+      <h2 style="font-family:'Space Grotesk',sans-serif; font-size:32px; color:#fff; margin-top:8px;">AI conversations that convert.</h2>
+      <p style="color:rgba(255,255,255,0.5); font-size:15px; margin-top:12px; max-width:500px; margin-left:auto; margin-right:auto;">Real SMS conversations between our AI and homeowners — booked and closed without any human involvement.</p>
+    </div>
+    <div class="sms-grid">
+      <div class="sms-box">[SMS SCREENSHOT — iMessage Default]<br><br>Light mode conversation thread showing AI booking a HVAC appointment</div>
+      <div class="sms-box">[SMS SCREENSHOT — iMessage Dark Mode]<br><br>Dark mode conversation thread showing missed call recovery and re-engagement</div>
+      <div class="sms-box">[SMS SCREENSHOT — Green SMS Theme]<br><br>Standard SMS thread showing review request follow-up after completed job</div>
+    </div>
+    <div class="sms-benchmarks">
+      <div class="sms-benchmark">
+        <div class="sms-num">94%</div>
+        <div class="sms-label">Of missed calls captured with AI</div>
+      </div>
+      <div class="sms-benchmark">
+        <div class="sms-num">$2,847</div>
+        <div class="sms-label">Average monthly revenue lost before automation</div>
+      </div>
+      <div class="sms-benchmark">
+        <div class="sms-num">28 sec</div>
+        <div class="sms-label">Average AI response to missed call</div>
+      </div>
+      <div class="sms-benchmark">
+        <div class="sms-num">82%</div>
+        <div class="sms-label">Of missed callers respond to AI text</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-dark" style="background:#111;">
+  <div class="container">
+    <h2 class="section-title fade-in">These numbers can be yours.</h2>
+    <p class="section-sub fade-in delay-1">Most clients see measurable results in the first 30 days of deployment.</p>
+    <div class="cta-buttons fade-in delay-2">
+      <a href="contact.html" class="btn btn-primary btn-lg">Book a Free Consultation</a>
+      <a href="clientele.html" class="btn btn-outline-white btn-lg">See Client Results →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <a href="index.html" class="footer-logo">Announce <span>Studios</span></a>
+      <div class="footer-links">
+        <a href="work.html" class="footer-link">Work</a>
+        <a href="ai-era.html" class="footer-link">AI Era</a>
+        <a href="clientele.html" class="footer-link">Clientele</a>
+        <a href="metrics.html" class="footer-link">Metrics</a>
+        <a href="studies.html" class="footer-link">Studies</a>
+        <a href="contact.html" class="footer-link">Contact</a>
+      </div>
+      <a href="contact.html" class="btn btn-primary btn-sm">Book a Consultation</a>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 Announce Studios · All rights reserved</div>
+      <div class="footer-tagline">"Built for the businesses that keep America running."</div>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>
