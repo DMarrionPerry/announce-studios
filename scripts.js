@@ -94,12 +94,15 @@ function animateNumbers(container) {
   });
 }
 
-// ——— Contact form validation ———
+// ——— Contact form validation + Formsubmit submission ———
 function initContactForm() {
   const form = document.getElementById('contactForm');
   if (!form) return;
-  form.addEventListener('submit', function(e) {
+
+  form.addEventListener('submit', async function(e) {
     e.preventDefault();
+
+    // Validate
     let valid = true;
     form.querySelectorAll('[required]').forEach(field => {
       const err = field.parentElement.querySelector('.form-error');
@@ -112,7 +115,6 @@ function initContactForm() {
         if (err) err.style.display = 'none';
       }
     });
-    // email format check
     const email = form.querySelector('#email');
     if (email && email.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value)) {
       email.classList.add('error');
@@ -120,13 +122,43 @@ function initContactForm() {
       if (err) { err.textContent = 'Please enter a valid email address.'; err.style.display = 'block'; }
       valid = false;
     }
-    if (valid) {
-      form.style.display = 'none';
-      const success = document.getElementById('formSuccess');
-      if (success) success.classList.add('show');
+    if (!valid) return;
+
+    // Loading state
+    const btn = form.querySelector('.btn-submit');
+    const originalText = btn.textContent;
+    btn.textContent = 'Sending…';
+    btn.disabled = true;
+    btn.style.opacity = '0.7';
+
+    // Submit to Formsubmit
+    const url = form.dataset.submitUrl;
+    const data = {};
+    new FormData(form).forEach((v, k) => { if (!k.startsWith('_')) data[k] = v; });
+
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(data)
+      });
+      const json = await res.json();
+      if (json.success === 'true' || json.success === true || res.ok) {
+        form.style.display = 'none';
+        const success = document.getElementById('formSuccess');
+        if (success) success.classList.add('show');
+      } else {
+        throw new Error('Submission failed');
+      }
+    } catch {
+      btn.textContent = originalText;
+      btn.disabled = false;
+      btn.style.opacity = '';
+      alert('Something went wrong. Please try again or email us directly.');
     }
   });
-  // live clear errors
+
+  // Live clear errors
   form.querySelectorAll('input, select, textarea').forEach(field => {
     field.addEventListener('input', () => {
       field.classList.remove('error');
